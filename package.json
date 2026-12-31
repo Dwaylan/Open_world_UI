@@ -8,5 +8,8 @@
   },
   "keywords": [],
   "author": "Dwaylan Akeem Applewhite",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "react-dom": "^19.3.1"
+  }
 }
